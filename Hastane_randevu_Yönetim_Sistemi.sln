@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37710.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Hastane_randevu_Yönetim_Sistemi", "Hastane_randevu_Yönetim_Sistemi.csproj", "{7DD33B08-9E07-401D-AC85-7DD74D37D00F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7DD33B08-9E07-401D-AC85-7DD74D37D00F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7DD33B08-9E07-401D-AC85-7DD74D37D00F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7DD33B08-9E07-401D-AC85-7DD74D37D00F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7DD33B08-9E07-401D-AC85-7DD74D37D00F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7CEA4507-41C5-455C-A562-A2B8BDBD3954}
+	EndGlobalSection
+EndGlobal
